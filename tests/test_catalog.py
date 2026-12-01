@@ -28,7 +28,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 VERSIONS = {
     "review-assistant": "0.1.0",
-    "four-eyes": "0.7.0",
+    "four-eyes": "0.8.0",
     "review-panel": "0.5.0",
     "vnote": "0.1.0",
 }
@@ -47,15 +47,15 @@ SOURCE_DIGESTS = {'skills/review-assistant/SKILL.md': 'f751d65c32e2178547178b6e3
  'skills/review-assistant/references/patent-portfolio.md': 'b692a86bf71a785f89835c1cfaa66aec6562fef37ab0eb37bc91200dd2a6bb4d',
  'skills/review-assistant/references/product-vendor.md': '93b9c9fcfb37d6990262646161cec223f954a72fdd77055f84d3651b79a45cfb',
  'skills/review-assistant/references/repo-code.md': '4ed493a6b40187ef5ca34badf844c38f1d8a245c0c184307b47786a114648dcf',
- 'skills/four-eyes/SKILL.md': 'd541b135a1ec6621416bec09f08742ebd9a9a1720320b39eb1b5d5edcb9e36db',
- 'skills/four-eyes/briefs.md': '7f2bf34ada58c7ed7c981106e14123545301e1459a90b581c670315c4ec0c82d',
+ 'skills/four-eyes/SKILL.md': '3d521ca5252cf7164d6743a262000079176428fd45f53cae441ec6212b5f8d9e',
+ 'skills/four-eyes/briefs.md': '16757510e975b10c6abe3958d73e7bc11c32c81775588887c010f9aa4bc79db3',
  'skills/review-panel/SKILL.md': '7d70eddb446357a27c5b0de05ecda5a706686fc5501cc56324d9340033365c21',
  'skills/review-panel/panel.example.toml': 'fe96eb38f8aad12ae11506d5015f96be1c5596248901ea87a3e9b17a68d2e6b4',
  'skills/review-panel/runtimes.md': '3f63c9f40abf86f6136cf86514f2a349e67edc4821cf2d0edf79182ac2f507ed',
  'skills/vnote/SKILL.md': '473aaaf5f7da2437cf5b9d7800d24f34a523e2cfc7627a55560e503682c9e419'}
 
 BODY_DIGESTS = {'skills/review-assistant/SKILL.md': '7c4ece004a995388062e9a7b9f9e1233bf4150e2d75e8d3246e947a8e49cd0a4',
- 'skills/four-eyes/SKILL.md': 'f97394e65ec9bd38b502f35df49f4d724155ac63ef067f4de619701c2c158b03',
+ 'skills/four-eyes/SKILL.md': '264a78e020567d85fbb1c3f27b22548a3fe3b496d38738a3a47aae1f3d41659d',
  'skills/review-panel/SKILL.md': 'd9d79df55ee4a7b93dfaf1c5070c53c3d27081770df9e0cfd90e7762a9bd597e',
  'skills/vnote/SKILL.md': 'f45d1d30d0b8f520aec8b76e9f762311654ea9ee4e0c29a7e76e9b567b3b763e'}
 
