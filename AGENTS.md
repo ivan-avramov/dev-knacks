@@ -2,7 +2,7 @@
 
 ## What this is
 
-`dev-knacks`: a marketplace of agent skills (review-assistant, four-eyes, review-panel, vnote). Each skill installs on its own: Claude Code plugin from `.claude-plugin/marketplace.json`; Codex and Cursor via `npx skills` or folder copy. Markdown plus stdlib unittest files; no build or lint.
+`dev-knacks`: a marketplace of agent skills (review-assistant, four-eyes, review-panel, vnote). Each skill installs on its own: `npx skills` for Claude Code, Codex and Cursor at once (recommended); Claude Code plugin from `.claude-plugin/marketplace.json`; folder copy. Markdown plus stdlib unittest files; no build or lint.
 
 ## Layout
 
