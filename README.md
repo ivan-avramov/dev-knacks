@@ -17,6 +17,17 @@ Install only the skills you want. Keep each skill's folder name; Cursor requires
 
 ### Claude Code
 
+On Claude Code 2.1.275 or later, one command adds the marketplace and installs a skill:
+
+```
+/plugin install review-assistant --marketplace ivan-avramov/dev-knacks
+/plugin install four-eyes --marketplace ivan-avramov/dev-knacks
+/plugin install review-panel --marketplace ivan-avramov/dev-knacks
+/plugin install vnote --marketplace ivan-avramov/dev-knacks
+```
+
+On earlier versions, add the marketplace first:
+
 ```
 /plugin marketplace add ivan-avramov/dev-knacks
 /plugin install <skill>@dev-knacks
