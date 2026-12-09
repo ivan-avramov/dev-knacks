@@ -11,7 +11,7 @@ Opinion and verify briefs state in the question: a finding that asks for a new g
 
 ## Implementer
 
-The specification or its path in the copy, the files in scope, the test directory named read-only, the copy's path, the test command and the regression set, what is stubbed and what done means. Report, as facts: each file added, changed or deleted, one line each; the commands run and their results; what in the specification it could not satisfy, and why. In a fix round it also gets the candidate, the adopted findings and the frozen tests, read-only; it satisfies the specification, not the tests, and reports a test the specification does not support instead of satisfying it.
+The specification or its path in the copy, the files in scope, the test directory named read-only, the copy's path, the test command and the regression set, what is stubbed and what done means. Report, as facts: each file added, changed or deleted, one line each; the commands run and their results; each test it added, with the behaviour and input it asserts; what in the specification it could not satisfy, and why. In a fix round it also gets the candidate, the adopted findings and the frozen tests, read-only; it satisfies the specification, not the tests, and reports a test the specification does not support instead of satisfying it.
 
 ## Test-writer
 

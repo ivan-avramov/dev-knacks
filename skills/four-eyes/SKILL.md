@@ -3,7 +3,7 @@ name: four-eyes
 description: A light method for non-trivial development work using several models in separated roles. The session designs and judges, a capable model implements, a different model writes tests before seeing the implementation, and a panel of other models reviews once and verifies once. Use for multi-file or substantial single-file changes, new components, architecture, anything touching security, permissions, secrets or a data boundary, or when the operator asks for four-eyes. Not for a helper session in someone else's run.
 metadata:
   source: https://github.com/ivan-avramov/dev-knacks
-  version: 0.9.0
+  version: 0.10.0
   requires: review-panel 0.5.0 or later (https://github.com/ivan-avramov/dev-knacks)
 ---
 
@@ -39,8 +39,8 @@ Before a fix round, weigh a step-back for each part where adopted findings or a 
 5. **Test.** The second delivery, given the designer's full-suite results when Go asked for them, runs the frozen tests and the regression set, reviews the candidate and gives a verdict. A frozen test the designer judges invalid, including one that constrains source structure rather than behaviour, is shown to the operator with the reason; only the test-writer amends it, keeping what the specification supports, runs it on baseline and candidate, and it is frozen again.
 6. **Change review.** Light: the panel's `opinion` on the candidate. Strict: its `verify` of the candidate against the reviewed specification and its changes adopted at Go. An existing review that counts as the opinion under review-panel's budget replaces steps 2 and 6, said so at Go; the verify then checks the repairs.
 7. **Fix**, when a finding is adopted; otherwise go to Accept. After weighing a step-back (Judging), the adopted findings and any revision the operator approved, and nothing else, go once to a fresh implementer session. A test it reports as unsupported by the specification is judged as in step 5. The fixed candidate gets the designer's full-suite run when Go asked for it, and another test-writer delivery, adding a test for each adopted defect with a reproducible failing case, the others checked by inspection, said so; then the panel's `verify` if the budget holds one.
-8. **Accept.** When the acceptance criteria are met and, in the designer's own runs, the frozen and failing-case tests pass on the final candidate and the regression set, and the full suite when Go asked for it, fail only as on the baseline, said so, no verified material defect is open, every finding has a disposition and the operator's tree is as it was, show the final diff with the findings and ask for acceptance; a refusal is outcome `rejected`. Apply implementation, tests and specification to the operator's tree and commit those paths only, as the operator's standing instructions allow, or ask. Push or release only when the operator says so, in that turn.
-9. **Report.** The block below, the findings with dispositions, declined ones quoted, requirements relaxed with the operator's words, residuals, and the tests with results; for a stopped or rejected run, where and why, and that nothing was committed or pushed.
+8. **Accept.** Once the frozen and failing-case tests pass on the final candidate in the designer's own runs, sort the tests the implementer wrote, in every round. One repeats a test-writer's test only when that test asserts the same behaviour on the same input; it does not land. One that asserts a behaviour or an input the test-writer's tests do not, including an exact message, error code, field, key set or ordering they leave open, adds something and lands. Remove the repeats from the final candidate, with any helper only they use, and run the kept tests. When the acceptance criteria are met and, in the designer's own runs, the frozen and failing-case tests pass on the final candidate and the regression set, and the full suite when Go asked for it, fail only as on the baseline, said so, no verified material defect is open, every finding has a disposition and the operator's tree is as it was, show the final diff with the findings and each kept implementer test with what it adds, and ask for acceptance; a refusal is outcome `rejected`. Apply implementation, tests and specification to the operator's tree and commit those paths only, as the operator's standing instructions allow, or ask. Push or release only when the operator says so, in that turn.
+9. **Report.** The block below, the findings with dispositions, declined ones quoted, requirements relaxed with the operator's words, residuals, the tests with results, and each landed implementer test with what it adds; for a stopped or rejected run, where and why, and that nothing was committed or pushed.
 
 ## Modes
 
@@ -64,11 +64,12 @@ Light is the default. In strict mode, tests and panel also attend to the threats
 ## Report block
 
 ```
-[four-eyes 0.9.0] outcome: completed | stopped | rejected; mode: light | strict (reason)
+[four-eyes 0.10.0] outcome: completed | stopped | rejected; mode: light | strict (reason)
 designer, implementer, fixes: <runtime: model, session each>
 test-writer: <runtime: model, session; continued | replaced>; tests frozen <time>, candidate revealed <time>
 panel: cold on <specification | candidate | existing review>: <per member: runtime: model, session, context, returned | failed>; verify: <per member | none>
 shared: <roles sharing a model or vendor>; not covered: <errors each shared model or vendor makes consistently>
 suite: regression set <tests>: <baseline / final counts>; full: <baseline / final counts | deferred>
+implementer tests: landed <count, each listed with what it adds | none>; repeats not landed: <count>
 go: <time, words>; accept: <time, words | none>; commit: <hash | none>; push: none | <words>
 ```
