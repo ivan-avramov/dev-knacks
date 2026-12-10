@@ -8,7 +8,7 @@
 
 - `.claude-plugin/marketplace.json`: one plugin entry per skill folder (`source` `./`, `strict` false, `skills` `["./skills/<name>"]`, `version`, `description`); four-eyes declares `dependencies` `["review-panel"]`.
 - `skills/<name>/`: `SKILL.md`, support files, human `README.md`.
-- `extras/four-eyes/`: CLAUDE/AGENTS instruction snippets for four-eyes.
+- `extras/four-eyes/`: CLAUDE/AGENTS instruction snippets for four-eyes; `dedupe-tests.prompt.md`, a standalone prompt, not part of the skill.
 - `tests/`: flat test files. `test_catalog.py`: catalog-wide checks. `test_review_assistant.py`: review-assistant structural checks.
 - `README.md`: human-facing catalog, install, layout, license.
 

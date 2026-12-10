@@ -7,7 +7,7 @@ Agent skills for reviewing material, running development work across several mod
 | Skill | Purpose | Version | Requires |
 |---|---|---|---|
 | [review-assistant](skills/review-assistant/) | Interactive, reviewer-driven review of design docs, products, vendors, patents, repos and benchmarks, ending in a shareable writeup. | 0.1.0 | none |
-| [four-eyes](skills/four-eyes/) | Non-trivial development work in separated roles: the session designs and judges, one model implements, another writes tests, a panel reviews once. | 0.9.0 | review-panel 0.5.0 or later |
+| [four-eyes](skills/four-eyes/) | Non-trivial development work in separated roles: the session designs and judges, one model implements and tests, another checks the result, a panel reviews once. | 0.10.0 | review-panel 0.5.0 or later |
 | [review-panel](skills/review-panel/) | A cold review, verification or research round by a panel of other models, judged by the driving session. | 0.5.0 | none |
 | [vnote](skills/vnote/) | Frontmatter schema, relation vocabulary and provenance rules for writing Basic Memory vault notes. | 0.1.0 | Basic Memory MCP server |
 
@@ -83,7 +83,7 @@ Installs don't follow new releases on their own.
 
 - `.claude-plugin/marketplace.json`: the marketplace; one plugin entry per skill, with its version.
 - `skills/<skill>/`: the skill (`SKILL.md` and its support files) and its human `README.md`. For example `skills/review-assistant/` holds `SKILL.md`, `references/` and `README.md`.
-- `extras/four-eyes/`: instruction snippets that make qualifying work invoke four-eyes.
+- `extras/four-eyes/`: instruction snippets that make qualifying work invoke four-eyes, and a prompt for removing duplicate tests that earlier versions left behind.
 - `tests/`: catalog-wide checks and the review-assistant suite.
 - `AGENTS.md`: guidance for agents working on this repository (`CLAUDE.md` imports it).
 
