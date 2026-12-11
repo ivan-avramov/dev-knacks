@@ -31,7 +31,7 @@ Requires review-panel 0.5.0 or later, from this marketplace. Install as describe
 
 Under the Claude Code plugin install the skill is listed as `four-eyes:four-eyes` (and review-panel as `review-panel:review-panel`); the snippet's "four-eyes skill" refers to it.
 
-To make qualifying work invoke the skill rather than rely on automatic selection, append [`extras/four-eyes/CLAUDE.snippet.md`](https://github.com/ivan-avramov/dev-knacks/blob/main/extras/four-eyes/CLAUDE.snippet.md) to `~/.claude/CLAUDE.md` and [`extras/four-eyes/AGENTS.snippet.md`](https://github.com/ivan-avramov/dev-knacks/blob/main/extras/four-eyes/AGENTS.snippet.md) to `~/.codex/AGENTS.md`. These snippets are repository extras, fetched separately; they are not part of the installed skill folder. The models come from review-panel's `~/.config/review-panel/panel.toml`, in its order.
+To make qualifying work invoke the skill rather than rely on automatic selection, append [`extras/four-eyes/CLAUDE.snippet.md`](https://github.com/ivan-avramov/dev-knacks/blob/main/extras/four-eyes/CLAUDE.snippet.md) to `~/.claude/CLAUDE.md` and [`extras/four-eyes/AGENTS.snippet.md`](https://github.com/ivan-avramov/dev-knacks/blob/main/extras/four-eyes/AGENTS.snippet.md) to `~/.codex/AGENTS.md`. These snippets are repository extras, fetched separately; they are not part of the installed skill folder. The skill works without them; the snippets only make it trigger more reliably. The models come from review-panel's `~/.config/review-panel/panel.toml`, in its order.
 
 ## Duplicate tests from earlier versions
 
