@@ -20,6 +20,7 @@
 
 - One folder per skill under `skills/`. Folder name = frontmatter `name` = marketplace entry `name`.
 - Marketplace entry `version` = frontmatter `metadata.version`. Bump both together on any change to a skill.
+- Versions are semver per skill. Any change under `skills/<name>/` bumps it, the README included: patch for wording that changes no behaviour; minor for a change to what the skill does or triggers on; major, from 1.0.0, for a change that breaks existing use. A change only to `extras/`, the root README, tests or this file bumps nothing.
 - Frontmatter keys: `name`, `description`, `metadata`; `metadata.source` is `https://github.com/ivan-avramov/dev-knacks`. `description` is the trigger; change it when scope changes; max 1024 characters.
 - Agent-facing files (`SKILL.md`, support files, this file) are terse directives. Rationale goes in that skill's `README.md`.
 - Skill instructions name no agent-specific tool (no `TodoWrite`, `AskUserQuestion`, `Task`, slash commands, Claude-only skill names); name capabilities generically. Exception: runtime dispatch recipes (`skills/review-panel/runtimes.md`, `skills/four-eyes/briefs.md`) name each CLI's own flags and tools.
