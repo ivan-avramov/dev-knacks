@@ -3,7 +3,7 @@ name: four-eyes
 description: A light method for non-trivial development work using several models in separated roles. The session designs and judges, a capable model implements and tests, a different model checks the candidate against the specification and writes a failing test for each defect it can reproduce, and a panel of other models reviews once and verifies once. Use for multi-file or substantial single-file changes, new components, architecture, anything touching security, permissions, secrets or a data boundary, or when the operator asks for four-eyes. Not for a helper session in someone else's run.
 metadata:
   source: https://github.com/ivan-avramov/dev-knacks
-  version: 0.10.0
+  version: 0.10.1
   requires: review-panel 0.5.0 or later (https://github.com/ivan-avramov/dev-knacks)
 ---
 
@@ -64,7 +64,7 @@ Light is the default. In strict mode, the checker and the panel also attend to t
 ## Report block
 
 ```
-[four-eyes 0.10.0] outcome: completed | stopped | rejected; mode: light | strict (reason)
+[four-eyes 0.10.1] outcome: completed | stopped | rejected; mode: light | strict (reason)
 designer, implementer, fixes: <runtime: model, session each>
 checker: <runtime: model, session; continued | replaced>; deliveries: <count>; tests added: <count>, amended or withdrawn: <count | none>
 panel: cold on <specification | candidate | existing review>: <per member: runtime: model, session, context, returned | failed>; verify: <per member | none>

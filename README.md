@@ -7,7 +7,7 @@ Agent skills for reviewing material, running development work across several mod
 | Skill | Purpose | Version | Requires |
 |---|---|---|---|
 | [review-assistant](skills/review-assistant/) | Interactive, reviewer-driven review of design docs, products, vendors, patents, repos and benchmarks, ending in a shareable writeup. | 0.1.0 | none |
-| [four-eyes](skills/four-eyes/) | Non-trivial development work in separated roles: the session designs and judges, one model implements and tests, another checks the result, a panel reviews once. | 0.10.0 | review-panel 0.5.0 or later |
+| [four-eyes](skills/four-eyes/) | Non-trivial development work in separated roles: the session designs and judges, one model implements and tests, another checks the result, a panel reviews once. | 0.10.1 | review-panel 0.5.0 or later |
 | [review-panel](skills/review-panel/) | A cold review, verification or research round by a panel of other models, judged by the driving session. | 0.5.0 | none |
 | [vnote](skills/vnote/) | Frontmatter schema, relation vocabulary and provenance rules for writing Basic Memory vault notes. | 0.1.0 | Basic Memory MCP server |
 

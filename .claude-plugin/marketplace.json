@@ -18,7 +18,7 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/four-eyes"],
-      "version": "0.10.0",
+      "version": "0.10.1",
       "description": "Non-trivial development work split across several models: design, implementation, an independent check and a review panel.",
       "dependencies": ["review-panel"]
     },

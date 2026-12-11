@@ -1,4 +1,4 @@
-# four-eyes 0.10.0
+# four-eyes 0.10.1
 
 An agent skill that puts the stages of a non-trivial change into separate hands: the session you talk to designs the change and judges the findings; a capable model implements and tests it from the approved specification; a different model checks the result against the specification and writes a failing test for each defect it can reproduce; and a panel of other models reviews the work once and verifies once. It runs on whatever models you have, down to one subscription with two models, and its report says which roles shared a model or a vendor, so you know what the configuration could not have caught.
 
