@@ -63,7 +63,7 @@ CROSS_REFERENCE_LINES = {}
 
 EXTRA_DIGESTS = {'extras/four-eyes/CLAUDE.snippet.md': '48421f05d1073345bc21859ebabe9e718b5ad9110b778be27504517ba1c5f5da',
  'extras/four-eyes/AGENTS.snippet.md': '30fc94c1ed9aa4b9f1912ec8611e44ed0ce26223f17085398433ad0559b322db',
- 'extras/four-eyes/dedupe-tests.prompt.md': '1e6c975004ea51887f34e6daf5193a7b65653be31482f7e8efaf0a5312cd25aa'}
+ 'extras/four-eyes/dedupe-tests.prompt.md': '81d5fd700828e9b5c073ad7f2f8c223936ab6835ffbdd6368244d84cf95c97b9'}
 
 MIT_NORMALIZED_DIGEST = '4e434e113bd4315d757584d4e9e2e87d16c28edf4f98a20e5a44147a9a86b9e5'
 
