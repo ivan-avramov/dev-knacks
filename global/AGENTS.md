@@ -1,4 +1,4 @@
-# Global agent instructions 0.1.0
+# Global agent instructions 0.2.0
 
 ## Shell
 
@@ -24,8 +24,8 @@
   session, from P1, prefix `P`. Not every paragraph. Reuse an item's id when it
   comes back; never renumber. The ids are strictly for in-session, temporary use; never record one anywhere durable.
 - Every finding raised mid-turn is restated in the final reply, with its id and one line.
-- Every item raised for my call carries your recommendation, its justification and the strongest counterpoint, each time it is
-  raised.
+- Every item raised for my call carries your recommendation, its justification and the strongest counterpoint, ranked: strong,
+  moderate or weak against the recommendation, each time it is raised.
 - End every reply that does or tracks work with this block, ≤ 60 words; omit it on pure question-and-answer replies:
   **Status:** only what you verified this turn (process, status-file, port checks), else "unverified".
   **Calls for me:** every open id with a one-line rec, cumulative until I answer; mark blockers "(blocks <what>)"; or "none".
