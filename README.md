@@ -79,11 +79,24 @@ Installs don't follow new releases on their own.
 - **Claude Code plugin:** each skill's version is pinned, so an update arrives only when that skill's version is bumped. Auto-update is off by default for marketplaces outside Anthropic's: turn it on under `/plugin` → Marketplaces → dev-knacks, or refresh by hand with `/plugin marketplace update dev-knacks`, then `claude plugin update <skill>@dev-knacks` and restart the session.
 - **Copy:** copy the folder again after `git pull`. **Symlink:** `git pull` is enough, but the agent then runs whatever is in your clone, including uncommitted edits.
 
+## Global instructions
+
+[`global/AGENTS.md`](global/AGENTS.md) holds my own user-wide instructions, separate from the skills; no skill install includes it. To use it on a machine, link it from a clone's root, then point each agent at the link. `ln -s` refuses to replace an existing file, so move any existing one aside first.
+
+```
+mkdir -p ~/.config ~/.codex
+ln -s "$PWD/global/AGENTS.md" ~/.config/AGENTS.md
+ln -s ~/.config/AGENTS.md ~/.codex/AGENTS.md
+```
+
+For Claude Code, put the line `@~/.config/AGENTS.md` in `~/.claude/CLAUDE.md`.
+
 ## Repository layout
 
 - `.claude-plugin/marketplace.json`: the marketplace; one plugin entry per skill, with its version.
 - `skills/<skill>/`: the skill (`SKILL.md` and its support files) and its human `README.md`. For example `skills/review-assistant/` holds `SKILL.md`, `references/` and `README.md`.
 - `extras/four-eyes/`: instruction snippets that make qualifying work invoke four-eyes, and a prompt for removing duplicate tests that earlier versions left behind.
+- `global/AGENTS.md`: the master copy of my user-wide agent instructions; see [Global instructions](#global-instructions).
 - `tests/`: catalog-wide checks and the review-assistant suite.
 - `AGENTS.md`: guidance for agents working on this repository (`CLAUDE.md` imports it).
 

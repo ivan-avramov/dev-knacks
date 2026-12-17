@@ -9,6 +9,7 @@
 - `.claude-plugin/marketplace.json`: one plugin entry per skill folder (`source` `./`, `strict` false, `skills` `["./skills/<name>"]`, `version`, `description`); four-eyes declares `dependencies` `["review-panel"]`.
 - `skills/<name>/`: `SKILL.md`, support files, human `README.md`.
 - `extras/four-eyes/`: CLAUDE/AGENTS instruction snippets for four-eyes; `dedupe-tests.prompt.md`, a standalone prompt, not part of the skill.
+- `global/AGENTS.md`: master copy of the owner's user-wide agent instructions; not a skill, not instructions for this repository.
 - `tests/`: flat test files. `test_catalog.py`: catalog-wide checks. `test_review_assistant.py`: review-assistant structural checks.
 - `README.md`: human-facing catalog, install, layout, license.
 
@@ -20,7 +21,7 @@
 
 - One folder per skill under `skills/`. Folder name = frontmatter `name` = marketplace entry `name`.
 - Marketplace entry `version` = frontmatter `metadata.version`. Bump both together on any change to a skill.
-- Versions are semver per skill. Any change under `skills/<name>/` bumps it, the README included: patch for wording that changes no behaviour; minor for a change to what the skill does or triggers on; major, from 1.0.0, for a change that breaks existing use. A change only to `extras/`, the root README, tests or this file bumps nothing.
+- Versions are semver per skill. Any change under `skills/<name>/` bumps it, the README included: patch for wording that changes no behaviour; minor for a change to what the skill does or triggers on; major, from 1.0.0, for a change that breaks existing use. A change only to `extras/`, `global/`, the root README, tests or this file bumps nothing.
 - Frontmatter keys: `name`, `description`, `metadata`; `metadata.source` is `https://github.com/ivan-avramov/dev-knacks`. `description` is the trigger; change it when scope changes; max 1024 characters.
 - Agent-facing files (`SKILL.md`, support files, this file) are terse directives. Rationale goes in that skill's `README.md`.
 - Skill instructions name no agent-specific tool (no `TodoWrite`, `AskUserQuestion`, `Task`, slash commands, Claude-only skill names); name capabilities generically. Exception: runtime dispatch recipes (`skills/review-panel/runtimes.md`, `skills/four-eyes/briefs.md`) name each CLI's own flags and tools.
