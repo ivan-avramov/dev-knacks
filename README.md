@@ -81,7 +81,7 @@ Installs don't follow new releases on their own.
 
 ## Global instructions
 
-[`global/AGENTS.md`](global/AGENTS.md) holds my own user-wide instructions, separate from the skills; no skill install includes it. To use it on a machine, link it from a clone's root, then point each agent at the link. `ln -s` refuses to replace an existing file, so move any existing one aside first.
+[`global/AGENTS.md`](global/AGENTS.md) holds my own user-wide instructions, separate from the skills; no skill install includes it. Its first line carries its version. To use it on a machine, link it from a clone's root, then point each agent at the link. `ln -s` refuses to replace an existing file, so move any existing one aside first.
 
 ```
 mkdir -p ~/.config ~/.codex

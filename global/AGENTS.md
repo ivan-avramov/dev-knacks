@@ -1,3 +1,5 @@
+# Global agent instructions 0.1.0
+
 ## Shell
 
 - `rm`, `cp` and `mv` are aliased to interactive `-iv` variants: always call `/bin/rm`, `/bin/cp`, `/bin/mv`.

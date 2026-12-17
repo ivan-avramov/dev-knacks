@@ -21,7 +21,8 @@
 
 - One folder per skill under `skills/`. Folder name = frontmatter `name` = marketplace entry `name`.
 - Marketplace entry `version` = frontmatter `metadata.version`. Bump both together on any change to a skill.
-- Versions are semver per skill. Any change under `skills/<name>/` bumps it, the README included: patch for wording that changes no behaviour; minor for a change to what the skill does or triggers on; major, from 1.0.0, for a change that breaks existing use. A change only to `extras/`, `global/`, the root README, tests or this file bumps nothing.
+- Versions are semver per skill. Any change under `skills/<name>/` bumps it, the README included: patch for wording that changes no behaviour; minor for a change to what the skill does or triggers on; major, from 1.0.0, for a change that breaks existing use. A change only to `extras/`, the root README, tests or this file bumps nothing.
+- `global/AGENTS.md` has its own semver, in its first line. Any change bumps it: patch for wording; minor for a rule added or changed; major, from 1.0.0, for a rule removed or reversed. It bumps no skill.
 - Frontmatter keys: `name`, `description`, `metadata`; `metadata.source` is `https://github.com/ivan-avramov/dev-knacks`. `description` is the trigger; change it when scope changes; max 1024 characters.
 - Agent-facing files (`SKILL.md`, support files, this file) are terse directives. Rationale goes in that skill's `README.md`.
 - Skill instructions name no agent-specific tool (no `TodoWrite`, `AskUserQuestion`, `Task`, slash commands, Claude-only skill names); name capabilities generically. Exception: runtime dispatch recipes (`skills/review-panel/runtimes.md`, `skills/four-eyes/briefs.md`) name each CLI's own flags and tools.
@@ -30,6 +31,7 @@
 ## Versions and pinned tests
 
 - Tests pin each skill: `tests/test_catalog.py` `VERSIONS` (version), `SOURCE_DIGESTS` (sha256 of each support file, and of each `SKILL.md` after `without_metadata()` strips its frontmatter `metadata`), `BODY_DIGESTS` (sha256 of each `SKILL.md` body below the frontmatter); `tests/test_review_assistant.py` version and word ceilings. An intended skill change updates them in the same commit as the version bump.
+- `tests/test_catalog.py` `GLOBAL_VERSION` and `GLOBAL_DIGEST` pin `global/AGENTS.md`; update both in the same commit as its bump.
 - A skill's version appears in: marketplace entry `version`; `SKILL.md` `metadata.version`; root `README.md` catalog row; any version in the skill's `README.md` heading or `SKILL.md` body (e.g. four-eyes' `[four-eyes x.y.z]` report line). Update all together.
 - Add a skill: create `skills/<name>/` with `SKILL.md` (frontmatter `name`, `description`, `metadata.version`, `metadata.source`); add the marketplace entry; add the root `README.md` catalog row; write `skills/<name>/README.md` linking the root install section; add the skill to the test constants above.
 

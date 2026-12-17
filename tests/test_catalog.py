@@ -65,6 +65,9 @@ EXTRA_DIGESTS = {'extras/four-eyes/CLAUDE.snippet.md': '48421f05d1073345bc21859e
  'extras/four-eyes/AGENTS.snippet.md': '30fc94c1ed9aa4b9f1912ec8611e44ed0ce26223f17085398433ad0559b322db',
  'extras/four-eyes/dedupe-tests.prompt.md': '81d5fd700828e9b5c073ad7f2f8c223936ab6835ffbdd6368244d84cf95c97b9'}
 
+GLOBAL_VERSION = "0.1.0"
+GLOBAL_DIGEST = '8d6d5db88c527e3a536d177b2d78c38d75638ecbccc572abfc6a2ee83a61519a'
+
 MIT_NORMALIZED_DIGEST = '4e434e113bd4315d757584d4e9e2e87d16c28edf4f98a20e5a44147a9a86b9e5'
 
 
@@ -393,6 +396,15 @@ class CatalogContracts(unittest.TestCase):
         for relative, expected in EXTRA_DIGESTS.items():
             with self.subTest(path=relative):
                 self.assertEqual(sha256(self.read_bytes(relative)), expected)
+
+    def test_global_instructions_version_and_digest(self):
+        """Preserving an invariant: a change to the global instructions comes with a version bump."""
+        data = self.read_bytes("global/AGENTS.md")
+        self.assertEqual(data.decode("utf-8").splitlines()[0],
+                         "# Global agent instructions " + GLOBAL_VERSION)
+        self.assertEqual(sha256(data), GLOBAL_DIGEST,
+                         "global/AGENTS.md changed: bump its version, then update "
+                         "GLOBAL_VERSION and GLOBAL_DIGEST")
 
     def test_markdown_references_resolve(self):
         """Preserving an invariant: packaged Markdown references remain usable."""
