@@ -31,7 +31,7 @@ VERSIONS = {
     "four-eyes": "0.10.1",
     "review-panel": "0.5.0",
     "vnote": "0.1.0",
-    "grounded-explainer": "0.3.0",
+    "grounded-explainer": "0.4.0",
 }
 SOURCE_URL = "https://github.com/ivan-avramov/dev-knacks"
 CHECK_COMMAND = "python3 -m unittest discover -s tests"
@@ -54,7 +54,7 @@ SOURCE_DIGESTS = {'skills/review-assistant/SKILL.md': 'f751d65c32e2178547178b6e3
  'skills/review-panel/panel.example.toml': 'fe96eb38f8aad12ae11506d5015f96be1c5596248901ea87a3e9b17a68d2e6b4',
  'skills/review-panel/runtimes.md': '3f63c9f40abf86f6136cf86514f2a349e67edc4821cf2d0edf79182ac2f507ed',
  'skills/vnote/SKILL.md': '473aaaf5f7da2437cf5b9d7800d24f34a523e2cfc7627a55560e503682c9e419',
- 'skills/grounded-explainer/SKILL.md': '9ac86a39622b83e7bf227177eeb26ec1e4b39eb49244cc6f04dc752bbb5349ee',
+ 'skills/grounded-explainer/SKILL.md': '6ced1c19183711c92411b68d5815ad139e5a2503d786aab0401afec5963168ee',
  'skills/grounded-explainer/board.md': 'd68c26a4c4728a3828f0029d61b61c1a3f193539e540988dc784fb7c7560e81a',
  'skills/grounded-explainer/hosts.md': '6038690ec995261d8ee3d0e2454f01dfe748df1db291521122d680a929e8d655'}
 
