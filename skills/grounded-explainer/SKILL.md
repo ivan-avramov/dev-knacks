@@ -4,7 +4,7 @@ description: Research a question, topic, decision or change and write an explain
 disable-model-invocation: true
 metadata:
   source: https://github.com/ivan-avramov/dev-knacks
-  version: "0.7.0"
+  version: "0.8.0"
 ---
 
 # Grounded explainer
@@ -27,7 +27,7 @@ Mode: explainer, the default. Build a board only when the user asks for a board;
 - Quote briefly and word for word, with a link or location; for code, file and line. Check that each quote occurs exactly in its source before it goes on the page, by script where you can. Never present a paraphrase as a quote.
 - Keep the voices apart and label them: the sources (quoted), your explanation, your opinion. Label anything from general knowledge rather than a source.
 - Give each source its date and standing: primary or secondary, independent or interested, current or dated.
-- Search for what weighs against the answer, not only for support.
+- Search for what weighs against the answer, not only for support. When every source comes from one party, such as a vendor's own documentation, look for independent ones: outage reports, critiques, third-party measurements. If none turn up, say so in the lede's caveat.
 - Report what you could not verify, and what you looked for and did not find.
 
 ## Checkpoints
@@ -70,12 +70,13 @@ Pictures:
 - Diagrams: shapes aligned to a grid with even gaps; components and boundaries named as the sources name them; every arrow labelled with what it carries or does; the part the point turns on in the accent colour; nothing decorative.
 - Illustrations: recognisable objects in true proportion and in their real setting, one light direction with shadow planes, two or three depth layers, parts labelled in place. Never stick figures, bare boxes or clip-art standing in for real things.
 - Animate a figure where its subject moves: messages or requests travelling between components in order, steps of a process lighting up in turn, a state changing, a quantity growing over time. Give it play, pause and step controls; keep the still frame fully labelled and readable; stop it under reduced-motion settings and while it is off screen; animate only position and opacity. Never animate for decoration.
-- Size the overview to carry the first screen, from a third to half of it. Keep every figure's labels legible at phone width.
+- Size the overview to carry the first screen, from a third to half of it. It fits a phone screen without sideways scrolling: re-lay it out or simplify it on narrow screens. A body figure may scroll sideways only when it cannot fit. Keep every figure's labels legible at phone width.
 - Look at each figure rendered at full size and at phone width, and run each animation through once; redraw anything that reads as a placeholder.
 
 Vocabulary panel:
 
 - Every linked term, source or numbered item in the text opens its definition in a side panel. Definitions stay pinned as a stack, newest on top; each can be collapsed or removed; links inside a definition pin theirs too.
+- The panel's header shows how many definitions are pinned and holds Collapse all (which becomes Expand all), Clear and Close. Closing keeps the stack: a small button with the count stays on screen to reopen it. Escape closes the panel.
 - Dock the panel beside the text, never over it. From about 720px wide, the panel takes at most 40% of the width and the main column narrows to the rest, so both stay fully visible; closing it restores the full width. Below that, open it as a bottom sheet of at most 60% of the height, with a close button.
 - Each definition quotes its source word for word with its location, then your gloss, labelled as yours. Where two states are compared, a toggle shows the definition in each.
 - Embed the vocabulary, quotes and sources as one JSON block the panel renders from.
