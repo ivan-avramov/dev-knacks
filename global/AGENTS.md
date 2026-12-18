@@ -1,4 +1,4 @@
-# Global agent instructions 0.2.0
+# Global agent instructions 0.3.0
 
 ## Shell
 
@@ -30,6 +30,14 @@
   **Status:** only what you verified this turn (process, status-file, port checks), else "unverified".
   **Calls for me:** every open id with a one-line rec, cumulative until I answer; mark blockers "(blocks <what>)"; or "none".
   **Next:** one line.
+
+## Session progress
+
+- When I ask about the work in progress (or "where are we", "the plan"), answer with a plan table from the best source available:
+  - phases, each with status; current phase bolded
+  - the current phase expanded into its steps, each with status; the current step bolded
+  - below the table, one line naming the source
+- Never create or edit a file to answer this.
 
 ## Git and anything that leaves the machine
 
