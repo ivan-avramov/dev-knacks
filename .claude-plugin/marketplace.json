@@ -39,12 +39,12 @@
       "description": "Frontmatter schema, relation vocabulary and provenance rules for Basic Memory vault notes."
     },
     {
-      "name": "research-assistant",
+      "name": "case-board",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/research-assistant"],
-      "version": "0.1.0",
-      "description": "Research a question and build an interactive page of findings, evidence, what backs and weighs against each, sources and gaps."
+      "skills": ["./skills/case-board"],
+      "version": "0.2.0",
+      "description": "Research a question and build an AI-powered page of findings, evidence, what backs and weighs against each, sources and gaps, as a claude.ai artifact or ChatGPT Site."
     }
   ]
 }
