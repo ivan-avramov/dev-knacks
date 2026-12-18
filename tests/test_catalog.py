@@ -31,7 +31,7 @@ VERSIONS = {
     "four-eyes": "0.10.1",
     "review-panel": "0.5.0",
     "vnote": "0.1.0",
-    "grounded-explainer": "0.5.0",
+    "grounded-explainer": "0.6.0",
 }
 SOURCE_URL = "https://github.com/ivan-avramov/dev-knacks"
 CHECK_COMMAND = "python3 -m unittest discover -s tests"
@@ -54,7 +54,7 @@ SOURCE_DIGESTS = {'skills/review-assistant/SKILL.md': 'f751d65c32e2178547178b6e3
  'skills/review-panel/panel.example.toml': 'fe96eb38f8aad12ae11506d5015f96be1c5596248901ea87a3e9b17a68d2e6b4',
  'skills/review-panel/runtimes.md': '3f63c9f40abf86f6136cf86514f2a349e67edc4821cf2d0edf79182ac2f507ed',
  'skills/vnote/SKILL.md': '473aaaf5f7da2437cf5b9d7800d24f34a523e2cfc7627a55560e503682c9e419',
- 'skills/grounded-explainer/SKILL.md': '9082baa12fc1b0b42127e718175222046993bc9ea2f1e08b86cbc66fefa2d8bb',
+ 'skills/grounded-explainer/SKILL.md': '7a76a9a092947e6feb3e3c82b92d9e640db4516228b76e83a288a2f80325ff96',
  'skills/grounded-explainer/board.md': 'd68c26a4c4728a3828f0029d61b61c1a3f193539e540988dc784fb7c7560e81a',
  'skills/grounded-explainer/hosts.md': '6038690ec995261d8ee3d0e2454f01dfe748df1db291521122d680a929e8d655'}
 
@@ -62,7 +62,7 @@ BODY_DIGESTS = {'skills/review-assistant/SKILL.md': '7c4ece004a995388062e9a7b9f9
  'skills/four-eyes/SKILL.md': 'b0f94689033de1a2cd91de41bab86d44a4ba76e4a3d9991698ec38f98a8d9e6a',
  'skills/review-panel/SKILL.md': 'd9d79df55ee4a7b93dfaf1c5070c53c3d27081770df9e0cfd90e7762a9bd597e',
  'skills/vnote/SKILL.md': 'f45d1d30d0b8f520aec8b76e9f762311654ea9ee4e0c29a7e76e9b567b3b763e',
- 'skills/grounded-explainer/SKILL.md': '894e068ac585789f7f2ffbc72f617b8075a2d25a12af1d2612f097b16fc4fc6c'}
+ 'skills/grounded-explainer/SKILL.md': 'd2dd37dc898eb8da8a1cc575623c1bbb69cfcc7eed88677e72f20c9c152c0392'}
 
 CROSS_REFERENCE_LINES = {}
 

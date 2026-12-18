@@ -3,7 +3,7 @@ name: grounded-explainer
 description: Research a question, topic, decision or change and write an explainer page that argues one answer from checked evidence, as a claude.ai artifact, ChatGPT Site or HTML file. The page opens with the answer as its title and an overview diagram, then a pinned vocabulary quoting sources word for word, sections whose headings state their point, figures where they explain, rival accounts or alternatives not taken, the evidence and its limits, open questions each with a recommendation and its strongest counterpoint, and sources with their standing. Fits a research question and a design doc for a change, pull request or proposal. A board of findings to mark is built only on request. Use when the user asks for an explainer, a write-up, a design doc or a page, or asks to research or explain a question in depth, including from research or documents already gathered; not for a quick chat answer. Not for a reviewer-led walkthrough (review-assistant), a cold review by other models (review-panel) or line-by-line code review.
 metadata:
   source: https://github.com/ivan-avramov/dev-knacks
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # Grounded explainer
@@ -42,20 +42,21 @@ Never present a list of findings for the user to judge one by one.
 
 One self-contained HTML page, built and published for the host per `hosts.md`, read top to bottom like a well-made design doc or long-form explainer. In order:
 
-1. A collapsed panel at the top holding one prompt that would reproduce the page, with a Copy button.
+1. A collapsed panel at the top holding the user's request word for word: each of their messages that shaped the page, in order, unedited, with a Copy button. Never a paraphrase or a reconstructed prompt.
 2. A meta line: what the page covers, the state or sources it reads from, the date.
 3. The title: the answer, as one sentence that makes a claim. Under it, a lede of three to five sentences: the answer, why it holds, the main caveat.
-4. An overview diagram of the mechanism or landscape the answer turns on. Label the arrows; mark what is new, contested or inferred; let the caption state the claim. Codes in it open their definitions. Draw it to the standard in Pictures below.
+4. An overview diagram of the mechanism or landscape the answer turns on. Label the arrows; mark what is new, contested or inferred; let the caption state the claim. Terms and items in it open their definitions. Draw it to the standard in Pictures below.
 5. A row of section links.
-6. The vocabulary: key terms, sources and named items, each with a short code, grouped.
-7. The body, one section per part of the argument, in the order it needs. For a question: context, then each sub-question, then rival accounts. For a change: the problem, goals and non-goals, the design part by part, then the alternatives not taken. Then for both: the evidence and its limits, the open questions, the sources.
+6. The vocabulary: key terms, sources and named items, grouped.
+7. The body, one section per part of the argument, in the order it needs, scaled to the depth asked for. For a question: context, then each sub-question, then rival accounts. For a change: the problem, goals and non-goals, the design part by part, then the alternatives not taken. Then for both: the evidence and its limits, the open questions, the sources.
 8. A footer: the page's history and what could not be checked.
 
 Body sections:
 
 - Each heading states the section's point as a sentence.
-- Prose first: short paragraphs that explain. Each claim sits in the prose with the code of its source or term; quote in place where the words carry the point, otherwise leave the quote to the definition panel.
-- Show comparisons as before and after (for a change, the old and new wording as a diff), a table, or bars; set key figures large, with their source.
+- Depth: a simple or short version keeps the answer, the overview, three to five sections, the open questions and the sources, and folds rival accounts and the limits of the evidence into those sections instead of dropping them.
+- Prose first: short paragraphs that explain. Each claim names its source or term in the sentence as a link: a term as its own word, a source by its author or short title. Give short codes only to numbered items such as changes, questions or incidents (C1, Q1). Quote in place where the words carry the point, otherwise leave the quote to the definition panel.
+- Show comparisons as before and after (for a change, the old and new wording as a diff), a table, or bars; set key figures large, with their source. Chart only quantities a source reports. Show the strength of evidence in words (strong, moderate, thin) or as an ordering, never as invented numbers.
 - Mark footing in the sentence where it matters: what the sources say, what you infer, what is assumed. Put your own reading of a point in a labelled note.
 - Open questions as a table: the question, your recommendation, the strongest counterpoint ranked strong, moderate or weak, and its state.
 - Sources as a list or table: each with its date, its standing and what it supports.
@@ -73,7 +74,7 @@ Pictures:
 
 Vocabulary panel:
 
-- Every code or term in the text opens its definition in a side panel. Definitions stay pinned as a stack, newest on top; each can be collapsed or removed; codes inside a definition pin theirs too.
+- Every linked term, source or numbered item in the text opens its definition in a side panel. Definitions stay pinned as a stack, newest on top; each can be collapsed or removed; links inside a definition pin theirs too.
 - Dock the panel beside the text, never over it. From about 720px wide, the panel takes at most 40% of the width and the main column narrows to the rest, so both stay fully visible; closing it restores the full width. Below that, open it as a bottom sheet of at most 60% of the height, with a close button.
 - Each definition quotes its source word for word with its location, then your gloss, labelled as yours. Where two states are compared, a toggle shows the definition in each.
 - Embed the vocabulary, quotes and sources as one JSON block the panel renders from.
@@ -81,12 +82,12 @@ Vocabulary panel:
 Also:
 
 - Give your recommendation on the answer and on every open question, each with its strongest counterpoint.
-- Plain language for the stated reader; define a term once, then use its code. No counts of findings as figures; no lists of facts standing in for explanation.
+- Plain language for the stated reader; define a term once, then link it where it recurs. No counts of findings as figures; no lists of facts standing in for explanation.
 - Readable on a phone.
 - In-page questions to a model are off by default. Add them only when the user asks: an Ask box on each section and each open question, following Live answers in `board.md` and the host's recipe in `hosts.md`.
 
 ## Before handing over
 
-- Test in a real browser before calling it done. Open every code and any toggle. With two definitions pinned, capture the page at about 1280, 720 and 390px wide, and check that no text sits under the panel and nothing scrolls sideways. Where the browser cannot size its window that small, load the page in a frame of that width. If no browser can be driven, say so.
+- Test in a real browser before calling it done. Open every link to the panel and any toggle. With two definitions pinned, capture the page at about 1280, 720 and 390px wide, and check that no text sits under the panel and nothing scrolls sideways. Where the browser cannot size its window that small, load the page in a frame of that width. If no browser can be driven, say so.
 - On each revision, keep the voices apart and the quotes verified.
 - Give the user the link or file path, what the page does on that host, and what you could not check.
