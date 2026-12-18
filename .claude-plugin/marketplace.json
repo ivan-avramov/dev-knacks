@@ -37,6 +37,14 @@
       "skills": ["./skills/vnote"],
       "version": "0.1.0",
       "description": "Frontmatter schema, relation vocabulary and provenance rules for Basic Memory vault notes."
+    },
+    {
+      "name": "research-assistant",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/research-assistant"],
+      "version": "0.1.0",
+      "description": "Research a question and build an interactive page of findings, evidence, what backs and weighs against each, sources and gaps."
     }
   ]
 }
