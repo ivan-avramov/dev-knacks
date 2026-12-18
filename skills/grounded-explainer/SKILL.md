@@ -4,7 +4,7 @@ description: Research a question, topic, decision or change and write an explain
 disable-model-invocation: true
 metadata:
   source: https://github.com/ivan-avramov/dev-knacks
-  version: "0.8.0"
+  version: "0.9.0"
 ---
 
 # Grounded explainer
@@ -48,7 +48,7 @@ One self-contained HTML page, built and published for the host per `hosts.md`, r
 3. The title: the answer, as one sentence that makes a claim. Under it, a lede of three to five sentences: the answer, why it holds, the main caveat.
 4. An overview diagram of the mechanism or landscape the answer turns on. Label the arrows; mark what is new, contested or inferred; let the caption state the claim. Terms and items in it open their definitions. Draw it to the standard in Pictures below.
 5. A row of section links.
-6. The vocabulary: key terms, sources and named items, grouped.
+6. The vocabulary: only the few concepts the answer turns on, grouped. Not every term used, and no sources; those stay linked where they appear and in the sources table.
 7. The body, one section per part of the argument, in the order it needs, scaled to the depth asked for. For a question: context, then each sub-question, then rival accounts. For a change: the problem, goals and non-goals, the design part by part, then the alternatives not taken. Then for both: the evidence and its limits, the open questions, the sources.
 8. A footer: the page's history and what could not be checked.
 
@@ -57,7 +57,7 @@ Body sections:
 - Each heading states the section's point as a sentence.
 - Depth: a simple or short version keeps the answer, the overview, three to five sections, the open questions and the sources, and folds rival accounts and the limits of the evidence into those sections instead of dropping them.
 - Prose first: short paragraphs that explain. Each claim names its source or term in the sentence as a link: a term as its own word, a source by its author or short title. Give short codes only to numbered items such as changes, questions or incidents (C1, Q1). Quote in place where the words carry the point, otherwise leave the quote to the definition panel.
-- Show comparisons as before and after (for a change, the old and new wording as a diff), a table, or bars; set key figures large, with their source. Chart only quantities a source reports. Show the strength of evidence in words (strong, moderate, thin) or as an ordering, never as invented numbers.
+- Show comparisons as before and after (for a change, the old and new wording as a diff), a table, or bars; set key figures large, with their source. Follow Data below.
 - Mark footing in the sentence where it matters: what the sources say, what you infer, what is assumed. Put your own reading of a point in a labelled note.
 - Open questions as a table: the question, your recommendation, the strongest counterpoint ranked strong, moderate or weak, and its state.
 - Sources as a list or table: each with its date, its standing and what it supports.
@@ -72,6 +72,14 @@ Pictures:
 - Animate a figure where its subject moves: messages or requests travelling between components in order, steps of a process lighting up in turn, a state changing, a quantity growing over time. Give it play, pause and step controls; keep the still frame fully labelled and readable; stop it under reduced-motion settings and while it is off screen; animate only position and opacity. Never animate for decoration.
 - Size the overview to carry the first screen, from a third to half of it. It fits a phone screen without sideways scrolling: re-lay it out or simplify it on narrow screens. A body figure may scroll sideways only when it cannot fit. Keep every figure's labels legible at phone width.
 - Look at each figure rendered at full size and at phone width, and run each animation through once; redraw anything that reads as a placeholder.
+
+Data:
+
+- Never show more precision than the data has. Length, position, area and colour scale all claim a measurement: use them only for a quantity a source reports or one you calculated and label as yours.
+- Match the form to what is known. An order or ranking: an ordered list or steps. Categories: labels or groups. A judgement, such as the strength of evidence or your confidence: words (strong, moderate, thin). A measured quantity: a chart on a true scale.
+- Draw to scale, from a zero baseline for bars. When values span orders of magnitude, use a labelled logarithmic scale or put the numbers in words; never a scale that is not to scale.
+- Keep the source's precision and uncertainty: round as it rounds, show its ranges and error bars, write "about" where it does. Do not derive precise figures from rough inputs.
+- Mark illustrative or assumed numbers as such inside the figure, not only in its caption.
 
 Vocabulary panel:
 
