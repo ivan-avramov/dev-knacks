@@ -10,7 +10,7 @@ Agent skills for reviewing material, running development work across several mod
 | [four-eyes](skills/four-eyes/) | Non-trivial development work in separated roles: the session designs and judges, one model implements and tests, another checks the result, a panel reviews once. | 0.10.1 | review-panel 0.5.0 or later |
 | [review-panel](skills/review-panel/) | A cold review, verification or research round by a panel of other models, judged by the driving session. | 0.5.0 | none |
 | [vnote](skills/vnote/) | Frontmatter schema, relation vocabulary and provenance rules for writing Basic Memory vault notes. | 0.1.0 | Basic Memory MCP server |
-| [case-board](skills/case-board/) | Research a question and build an AI-powered page to work through what was found, as a claude.ai artifact or a ChatGPT Site: findings by sub-question, brief verbatim evidence, what backs and weighs against each, sources and their standing, open questions, live questions to the model per finding, and marks copied out as Markdown. | 0.2.0 | a way to publish or show an HTML page; web search or connected tools for research beyond given documents; a host model (claude.ai) for in-page answers |
+| [grounded-explainer](skills/grounded-explainer/) | Research a question or explain a change as a page that argues one answer from checked evidence: the answer as title, one diagram, a pinned vocabulary quoting sources word for word, sections whose headings state their point, rival accounts or alternatives, open questions with recommendations, sources and their standing. A board of findings to mark is opt-in. | 0.3.0 | a way to publish or show an HTML page; web search, a repository or connected tools for research beyond given documents; a host model (claude.ai) for opt-in in-page answers |
 
 ## Install
 
@@ -49,7 +49,7 @@ For Claude Code only. On Claude Code 2.1.275 or later, one command adds the mark
 /plugin install four-eyes --marketplace ivan-avramov/dev-knacks
 /plugin install review-panel --marketplace ivan-avramov/dev-knacks
 /plugin install vnote --marketplace ivan-avramov/dev-knacks
-/plugin install case-board --marketplace ivan-avramov/dev-knacks
+/plugin install grounded-explainer --marketplace ivan-avramov/dev-knacks
 ```
 
 On earlier versions, add the marketplace first:

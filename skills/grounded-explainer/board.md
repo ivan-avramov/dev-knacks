@@ -1,30 +1,6 @@
----
-name: case-board
-description: Research a question or topic and build an AI-powered interactive page to explore and judge what was found, published as a claude.ai artifact, a ChatGPT Site or a local file. The page lays out findings by sub-question, each with a plain explanation, brief verbatim evidence, what backs it, what weighs against it and what it leaves open, plus sources and their standing, open questions and gaps, a pinned vocabulary, and the reader's marks copied out as Markdown. Where the host offers a model, the reader can ask about, challenge or dig into each finding from the page. A single document can be the main source. Use when the user wants to research, investigate or map a question and wants a page to work through, not only a chat answer. Not for a conversational, reviewer-driven walkthrough of given material (review-assistant), an unattended cold review by other models (review-panel), or line-by-line code review.
-metadata:
-  source: https://github.com/ivan-avramov/dev-knacks
-  version: "0.2.0"
----
+# Board mode
 
-# Case board
-
-## Framing
-
-Establish, asking only for what is missing:
-
-- the question, and the decision or work it feeds;
-- the sources allowed: the web, documents given, connected tools; a document to examine, if any;
-- a prior state to compare against (an earlier version, a past answer), or none;
-- who will read the page;
-- the host: claude.ai artifact, ChatGPT Site, or a local file. Infer it from the tools you have; ask only if unclear. Load `hosts.md` for that host.
-
-## Ground rules
-
-- Read before writing. Change no source.
-- Quote briefly and word for word, with a link or location. Check that each quote occurs exactly in its source. Never present a paraphrase as a quote.
-- Keep four voices apart and label each: the sources (quoted), your plain explanation, your opinion, and live answers generated on the page when a reader asks. Label anything drawn from general knowledge rather than a source.
-- Give each source's date and the weight it can bear: primary or secondary, independent or interested, current or dated.
-- Report what you could not verify, and what you looked for and did not find.
+Only when the user asks for a board. Framing and Ground rules in `SKILL.md` apply; this file replaces its Checkpoints, Page and Before handing over. Live answers are a fourth voice, labelled as such.
 
 ## Checkpoints
 
@@ -66,11 +42,11 @@ Also:
 - Plain language; few pictures, each one earning its place; readable on a phone.
 - Add a collapsed panel at the top holding the request that produced the page.
 
-## Live actions
+## Live answers
 
 Per finding: Ask (a free question), Challenge (the strongest case against it), Simpler (explain it plainer), Dig (search further; only where the host's model can search). On the overview: Draft verdict (from the reader's marks and notes).
 
-- Send the model the finding, its evidence, its sources and the question as data, with instructions to answer from them, say when they do not settle it, and keep to the four voices.
+- Send the model the finding, its evidence, its sources and the question as data, with instructions to answer from them, say when they do not settle it, and keep the voices apart.
 - Label every answer as a live answer, generated on request and not checked. Show the sources a search returns as links.
 - Check each quote in an answer against the embedded quotes and source text; mark those that match as found, the rest as unverified.
 - Treat answers as text, never markup.

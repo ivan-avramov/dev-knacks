@@ -2,7 +2,7 @@
 
 ## What this is
 
-`dev-knacks`: a marketplace of agent skills (review-assistant, four-eyes, review-panel, vnote, case-board). Each skill installs on its own: `npx skills` for Claude Code, Codex and Cursor at once (recommended); Claude Code plugin from `.claude-plugin/marketplace.json`; folder copy. Markdown plus stdlib unittest files; no build or lint.
+`dev-knacks`: a marketplace of agent skills (review-assistant, four-eyes, review-panel, vnote, grounded-explainer). Each skill installs on its own: `npx skills` for Claude Code, Codex and Cursor at once (recommended); Claude Code plugin from `.claude-plugin/marketplace.json`; folder copy. Markdown plus stdlib unittest files; no build or lint.
 
 ## Layout
 
@@ -25,7 +25,7 @@
 - `global/AGENTS.md` has its own semver, in its first line. Any change bumps it: patch for wording; minor for a rule added or changed; major, from 1.0.0, for a rule removed or reversed. It bumps no skill.
 - Frontmatter keys: `name`, `description`, `metadata`; `metadata.source` is `https://github.com/ivan-avramov/dev-knacks`. `description` is the trigger; change it when scope changes; max 1024 characters.
 - Agent-facing files (`SKILL.md`, support files, this file) are terse directives. Rationale goes in that skill's `README.md`.
-- Skill instructions name no agent-specific tool (no `TodoWrite`, `AskUserQuestion`, `Task`, slash commands, Claude-only skill names); name capabilities generically. Exception: runtime dispatch recipes (`skills/review-panel/runtimes.md`, `skills/four-eyes/briefs.md`) name each CLI's own flags and tools; host recipes (`skills/case-board/hosts.md`) name each host's own tools and APIs.
+- Skill instructions name no agent-specific tool (no `TodoWrite`, `AskUserQuestion`, `Task`, slash commands, Claude-only skill names); name capabilities generically. Exception: runtime dispatch recipes (`skills/review-panel/runtimes.md`, `skills/four-eyes/briefs.md`) name each CLI's own flags and tools; host recipes (`skills/grounded-explainer/hosts.md`) name each host's own tools and APIs.
 - Commit no specs, run records or session links; no `docs/`.
 
 ## Versions and pinned tests
