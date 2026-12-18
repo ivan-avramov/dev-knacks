@@ -1,9 +1,10 @@
 ---
 name: grounded-explainer
-description: Research a question, topic, decision or change and write an explainer page that argues one answer from checked evidence, as a claude.ai artifact, ChatGPT Site or HTML file. The page opens with the answer as its title and an overview diagram, then a pinned vocabulary quoting sources word for word, sections whose headings state their point, figures where they explain, rival accounts or alternatives not taken, the evidence and its limits, open questions each with a recommendation and its strongest counterpoint, and sources with their standing. Fits a research question and a design doc for a change, pull request or proposal. A board of findings to mark is built only on request. Use when the user asks for an explainer, a write-up, a design doc or a page, or asks to research or explain a question in depth, including from research or documents already gathered; not for a quick chat answer. Not for a reviewer-led walkthrough (review-assistant), a cold review by other models (review-panel) or line-by-line code review.
+description: Research a question, topic, decision or change and write an explainer page that argues one answer from checked evidence, as a claude.ai artifact, ChatGPT Site or HTML file. The page opens with the answer as its title and an overview diagram, then a pinned vocabulary quoting sources word for word, sections whose headings state their point, figures where they explain, rival accounts or alternatives not taken, the evidence and its limits, open questions each with a recommendation and its strongest counterpoint, and sources with their standing. Fits a research question and a design doc for a change, pull request or proposal. A board of findings to mark is built only on request. Use only when the user invokes this skill by name or asks for a grounded explainer. Never for a request to explain, ground, research or write up something in the conversation, however deep; not for a reviewer-led walkthrough (review-assistant) or a cold review by other models (review-panel).
+disable-model-invocation: true
 metadata:
   source: https://github.com/ivan-avramov/dev-knacks
-  version: "0.6.0"
+  version: "0.7.0"
 ---
 
 # Grounded explainer
