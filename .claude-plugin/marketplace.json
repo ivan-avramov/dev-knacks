@@ -27,7 +27,7 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/review-panel"],
-      "version": "0.6.0",
+      "version": "0.6.1",
       "description": "Cold review, verification or research by a panel of other models, judged by the driving session."
     },
     {

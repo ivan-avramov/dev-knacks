@@ -1,6 +1,6 @@
 # review-panel
 
-An agent skill for adversarial review by a panel of other models. The session driving your work (the driver) writes a question, sends the same brief to every panel member in parallel, each in a fresh read-only session, then judges their findings: it adopts what it agrees with, rejects what it does not, and needs no consensus. You see its conclusions beside each member's position, and which members ran the driver's own model or vendor.
+An agent skill for adversarial review by a panel of other models. The session driving your work (the driver) writes a question, sends the same brief to every panel member in parallel, each in a fresh session, then judges their findings: it adopts what it agrees with, rejects what it does not, and needs no consensus. You see its conclusions beside each member's position, and which members ran the driver's own model or vendor.
 
 Three modes:
 
@@ -10,7 +10,7 @@ Three modes:
 
 A piece of work gets one opinion and at most one verify; an existing independent review you accept, such as a pull-request review, counts as the opinion. Revising the material, renaming the phase or swapping members does not reset that; more review is your call. (0.4.x had a `converge` mode that re-reviewed each revision for up to three rounds; 0.5.0 drops it.)
 
-Each member gets the least context its review needs: `sealed` (the brief alone), `briefed` (plus chosen files) or `checkout` (a read-only copy of the repository), with `web` added where the material makes claims about the outside world. `runtimes.md` says how each runtime is run and what it reports.
+Each member gets the least context its review needs: `sealed` (the brief alone), `briefed` (plus chosen files) or `checkout` (a copy of the repository), with `web` added where the material makes claims about the outside world. `runtimes.md` says how each runtime is run and what it reports.
 
 ## Install
 
@@ -28,6 +28,6 @@ The panel exists to generate adversarial pressure, not agreement. Reviewers alwa
 
 ## History
 
-0.6.0 drops the sandbox flag from the Codex command: whether a member needs a sandbox is the driver's call, and without the flag Codex runs under your own configuration. Members are still asked only to read.
+0.6.0 drops the sandbox flag from the Codex command: whether a member needs a sandbox is the driver's call, and without the flag Codex runs under your own configuration. 0.6.1 takes the remaining read-only wording out of the skill: it describes a review, and how each member is run is for the driver to decide from the work it asks of it.
 
 The earlier history, including 0.4.x, lives in the archived `ivan-avramov/review-panel` repository.

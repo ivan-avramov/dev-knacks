@@ -3,7 +3,7 @@ name: review-panel
 description: Send an artifact, a question or a problem to a panel of other models for a cold review, a verification of repairs or independent designs, then judge what they return. Use when asked for a cold review, a second opinion or a panel of other models, or when a workflow such as four-eyes calls for one.
 metadata:
   source: https://github.com/ivan-avramov/dev-knacks
-  version: 0.6.0
+  version: 0.6.1
 ---
 
 # Review panel
@@ -16,7 +16,7 @@ Members come from `~/.config/review-panel/panel.toml` in order, as amended by th
 
 A fresh session has its own id, no resume, fork or inherited transcript, and user instructions suppressed where the runtime allows. Report members that share the driver's model or vendor; a fresh session of the same model removes only anchoring.
 
-Give the least context that allows a faithful review: `sealed`, the brief alone in a new empty directory; `briefed`, plus named files copied there, renaming any the runtime would load as instructions; `checkout`, a read-only copy of the repository, never the driver's tree. Add `web` for research and for claims about external behaviour. Mark a level whose user instructions cannot be suppressed `user instructions loaded` or `unconfirmed`.
+Give the least context that allows a faithful review: `sealed`, the brief alone in a new empty directory; `briefed`, plus named files copied there, renaming any the runtime would load as instructions; `checkout`, a copy of the repository, never the driver's tree. Add `web` for research and for claims about external behaviour. Mark a level whose user instructions cannot be suppressed `user instructions loaded` or `unconfirmed`.
 
 ## Brief
 
@@ -46,7 +46,7 @@ Budget: one opinion and at most one verify per work item, or less if the caller 
 
 ## Run
 
-Show the roster (`review-panel <version> <mode>: <member> <runtime> <model> <context>; ...`). Scan the brief and staged files for secrets before dispatch; a hit stops it and goes to the operator. Dispatch all members at once, read-only, under their timeouts; judge once all have returned. Keep the brief, raw outputs and each reported model, session and exit status outside the material. A valid result is a return with its mode contract's fields or, for an opinion, `NOTHING OF SUBSTANCE`, ignoring case, punctuation and formatting; anything else is no result, never agreement, and the driver never stands in for it. A dispatch with no valid result is reported failed; one unchanged retry may take its place.
+Show the roster (`review-panel <version> <mode>: <member> <runtime> <model> <context>; ...`). Scan the brief and staged files for secrets before dispatch; a hit stops it and goes to the operator. Dispatch all members at once, under their timeouts; judge once all have returned. Keep the brief, raw outputs and each reported model, session and exit status outside the material. A valid result is a return with its mode contract's fields or, for an opinion, `NOTHING OF SUBSTANCE`, ignoring case, punctuation and formatting; anything else is no result, never agreement, and the driver never stands in for it. A dispatch with no valid result is reported failed; one unchanged retry may take its place.
 
 ## Judging and report
 
