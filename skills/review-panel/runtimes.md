@@ -13,7 +13,7 @@ claude -p --model <model> --setting-sources "" --strict-mcp-config --tools "<too
 ## codex
 
 ```
-codex exec --skip-git-repo-check --sandbox read-only --ephemeral -c model_reasoning_effort=<effort> [-m <model>] < <brief-file>
+codex exec --skip-git-repo-check --ephemeral -c model_reasoning_effort=<effort> [-m <model>] < <brief-file>
 ```
 
 Without `-m` the default model runs. Read `model:` and `session id:` from the stderr header, the answer from stdout. Codex loads `AGENTS.md` from the directory and `~/.codex/AGENTS.md`; while the latter exists the level carries `user instructions loaded`. Web access is unverified. To continue a session, omit `--ephemeral`, then `codex exec resume <session id>`.

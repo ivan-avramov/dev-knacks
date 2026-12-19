@@ -28,4 +28,6 @@ The panel exists to generate adversarial pressure, not agreement. Reviewers alwa
 
 ## History
 
+0.6.0 drops the sandbox flag from the Codex command: whether a member needs a sandbox is the driver's call, and without the flag Codex runs under your own configuration. Members are still asked only to read.
+
 The earlier history, including 0.4.x, lives in the archived `ivan-avramov/review-panel` repository.

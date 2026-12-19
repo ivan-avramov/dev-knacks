@@ -18,7 +18,7 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/four-eyes"],
-      "version": "0.10.1",
+      "version": "0.11.0",
       "description": "Non-trivial development work split across several models: design, implementation, an independent check and a review panel.",
       "dependencies": ["review-panel"]
     },
@@ -27,7 +27,7 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/review-panel"],
-      "version": "0.5.0",
+      "version": "0.6.0",
       "description": "Cold review, verification or research by a panel of other models, judged by the driving session."
     },
     {

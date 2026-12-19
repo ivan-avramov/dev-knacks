@@ -31,5 +31,5 @@ Later deliveries, the same session or a replacement given the specification, eac
 Panel members use review-panel's `runtimes.md`. The implementer and checker run from the copy with its project instructions, able to edit and run the test command:
 
 - Claude CLI: `claude -p --model <model> --setting-sources "project,local" --strict-mcp-config --tools "Read,Edit,Write,Grep,Glob,Bash" --permission-mode acceptEdits --allowedTools "Bash(<test command>:*)" --output-format json < <brief-file>`; a later delivery adds `--resume <session_id>`.
-- Codex: `codex exec --skip-git-repo-check --sandbox workspace-write -c model_reasoning_effort=<effort> [-m <model>] < <brief-file>`, without `--ephemeral`; a later delivery is `codex exec resume <session id>`.
+- Codex: `codex exec --skip-git-repo-check -c model_reasoning_effort=<effort> [-m <model>] < <brief-file>`, without `--ephemeral`; a later delivery is `codex exec resume <session id>`.
 - cursor-agent and a host subagent cannot be continued, so they can implement but not check.

@@ -28,8 +28,8 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 VERSIONS = {
     "review-assistant": "0.1.0",
-    "four-eyes": "0.10.1",
-    "review-panel": "0.5.0",
+    "four-eyes": "0.11.0",
+    "review-panel": "0.6.0",
     "vnote": "0.1.0",
     "grounded-explainer": "0.9.0",
 }
@@ -49,18 +49,18 @@ SOURCE_DIGESTS = {'skills/review-assistant/SKILL.md': 'f751d65c32e2178547178b6e3
  'skills/review-assistant/references/patent-portfolio.md': 'b692a86bf71a785f89835c1cfaa66aec6562fef37ab0eb37bc91200dd2a6bb4d',
  'skills/review-assistant/references/product-vendor.md': '93b9c9fcfb37d6990262646161cec223f954a72fdd77055f84d3651b79a45cfb',
  'skills/review-assistant/references/repo-code.md': '4ed493a6b40187ef5ca34badf844c38f1d8a245c0c184307b47786a114648dcf',
- 'skills/four-eyes/SKILL.md': 'cb7cb8e38abd06793d7fad6388ab6d03d6aea547ec89346d86a401c52d3acb33',
- 'skills/four-eyes/briefs.md': '5e3cc49766d7491a74f8478743a64bbef7a68c519e82359538373f65d4e9f75b',
+ 'skills/four-eyes/SKILL.md': '9ade0668dacc282df90cf8dc68bb5e8faea05f2930cc593cd288cd3c1d98c77f',
+ 'skills/four-eyes/briefs.md': '992d7be6913c61cf2592094fcd2dff7a08ecfce22826fc503bc3d4b52bea5c5f',
  'skills/review-panel/SKILL.md': '7d70eddb446357a27c5b0de05ecda5a706686fc5501cc56324d9340033365c21',
  'skills/review-panel/panel.example.toml': 'fe96eb38f8aad12ae11506d5015f96be1c5596248901ea87a3e9b17a68d2e6b4',
- 'skills/review-panel/runtimes.md': '3f63c9f40abf86f6136cf86514f2a349e67edc4821cf2d0edf79182ac2f507ed',
+ 'skills/review-panel/runtimes.md': '0ba65c6d0e79ff35715c8a593e90bfc3675d52d919d73abe36ba46c359f8a0ba',
  'skills/vnote/SKILL.md': '473aaaf5f7da2437cf5b9d7800d24f34a523e2cfc7627a55560e503682c9e419',
  'skills/grounded-explainer/SKILL.md': 'fefcea7e8a5fb3c123a15c0916ab8fc025667a308a4e5632b75a1b866c757884',
  'skills/grounded-explainer/board.md': 'd68c26a4c4728a3828f0029d61b61c1a3f193539e540988dc784fb7c7560e81a',
  'skills/grounded-explainer/hosts.md': '6038690ec995261d8ee3d0e2454f01dfe748df1db291521122d680a929e8d655'}
 
 BODY_DIGESTS = {'skills/review-assistant/SKILL.md': '7c4ece004a995388062e9a7b9f9e1233bf4150e2d75e8d3246e947a8e49cd0a4',
- 'skills/four-eyes/SKILL.md': 'b0f94689033de1a2cd91de41bab86d44a4ba76e4a3d9991698ec38f98a8d9e6a',
+ 'skills/four-eyes/SKILL.md': 'ce300ce4ea3632274436a5d9274cd1417a91c93eacd5d1c43911f56b4621aea8',
  'skills/review-panel/SKILL.md': 'd9d79df55ee4a7b93dfaf1c5070c53c3d27081770df9e0cfd90e7762a9bd597e',
  'skills/vnote/SKILL.md': 'f45d1d30d0b8f520aec8b76e9f762311654ea9ee4e0c29a7e76e9b567b3b763e',
  'skills/grounded-explainer/SKILL.md': 'f709ea17d7c76c2746cb474a856cc495d95d4b107643599ae68a2c0a6962ca13'}

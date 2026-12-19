@@ -3,7 +3,7 @@ name: review-panel
 description: Send an artifact, a question or a problem to a panel of other models for a cold review, a verification of repairs or independent designs, then judge what they return. Use when asked for a cold review, a second opinion or a panel of other models, or when a workflow such as four-eyes calls for one.
 metadata:
   source: https://github.com/ivan-avramov/dev-knacks
-  version: 0.5.0
+  version: 0.6.0
 ---
 
 # Review panel
