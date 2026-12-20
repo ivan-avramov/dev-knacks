@@ -1,4 +1,4 @@
-# Global agent instructions 0.3.0
+# Global agent instructions 0.4.0
 
 ## Shell
 
@@ -26,7 +26,8 @@
 - Every finding raised mid-turn is restated in the final reply, with its id and one line.
 - Every item raised for my call carries your recommendation, its justification and the strongest counterpoint, ranked: strong,
   moderate or weak against the recommendation, each time it is raised.
-- End every reply that does or tracks work with this block, ≤ 60 words; omit it on pure question-and-answer replies:
+- End every reply that does or tracks work with this block, ≤ 60 words; omit it on pure question-and-answer replies.
+  Write each of its three fields as a paragraph of its own, a blank line before each: a single line break renders as a space.
   **Status:** only what you verified this turn (process, status-file, port checks), else "unverified".
   **Calls for me:** every open id with a one-line rec, cumulative until I answer; mark blockers "(blocks <what>)"; or "none".
   **Next:** one line.
