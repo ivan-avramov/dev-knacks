@@ -28,7 +28,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 VERSIONS = {
     "review-assistant": "0.1.0",
-    "four-eyes": "0.11.0",
+    "four-eyes": "0.12.0",
     "review-panel": "0.6.1",
     "vnote": "0.1.0",
     "grounded-explainer": "0.9.0",
@@ -49,8 +49,8 @@ SOURCE_DIGESTS = {'skills/review-assistant/SKILL.md': 'f751d65c32e2178547178b6e3
  'skills/review-assistant/references/patent-portfolio.md': 'b692a86bf71a785f89835c1cfaa66aec6562fef37ab0eb37bc91200dd2a6bb4d',
  'skills/review-assistant/references/product-vendor.md': '93b9c9fcfb37d6990262646161cec223f954a72fdd77055f84d3651b79a45cfb',
  'skills/review-assistant/references/repo-code.md': '4ed493a6b40187ef5ca34badf844c38f1d8a245c0c184307b47786a114648dcf',
- 'skills/four-eyes/SKILL.md': '9ade0668dacc282df90cf8dc68bb5e8faea05f2930cc593cd288cd3c1d98c77f',
- 'skills/four-eyes/briefs.md': '992d7be6913c61cf2592094fcd2dff7a08ecfce22826fc503bc3d4b52bea5c5f',
+ 'skills/four-eyes/SKILL.md': '659dc5e73f3e46e4163676b7381c7ae3f5fa00b2affa86bec8f7261138986811',
+ 'skills/four-eyes/briefs.md': '10932ec756c6e417d8ac118b4dbe5ce2f7f137262c2132cee456f525e3be5df7',
  'skills/review-panel/SKILL.md': 'a433f2c1ab0c779afe3438aa502190954c0231b1641e99f716b9982644702d14',
  'skills/review-panel/panel.example.toml': 'fe96eb38f8aad12ae11506d5015f96be1c5596248901ea87a3e9b17a68d2e6b4',
  'skills/review-panel/runtimes.md': '0ba65c6d0e79ff35715c8a593e90bfc3675d52d919d73abe36ba46c359f8a0ba',
@@ -60,7 +60,7 @@ SOURCE_DIGESTS = {'skills/review-assistant/SKILL.md': 'f751d65c32e2178547178b6e3
  'skills/grounded-explainer/hosts.md': '6038690ec995261d8ee3d0e2454f01dfe748df1db291521122d680a929e8d655'}
 
 BODY_DIGESTS = {'skills/review-assistant/SKILL.md': '7c4ece004a995388062e9a7b9f9e1233bf4150e2d75e8d3246e947a8e49cd0a4',
- 'skills/four-eyes/SKILL.md': 'ce300ce4ea3632274436a5d9274cd1417a91c93eacd5d1c43911f56b4621aea8',
+ 'skills/four-eyes/SKILL.md': '0c4757a82c0cf89a3cd7fc264c689e346a0a2c10b5dfaf79ef75ce6b68c722c6',
  'skills/review-panel/SKILL.md': '03a1d17304ae52cdd45932b4398641cc596724bdb31325ce94de2f79f4feead4',
  'skills/vnote/SKILL.md': 'f45d1d30d0b8f520aec8b76e9f762311654ea9ee4e0c29a7e76e9b567b3b763e',
  'skills/grounded-explainer/SKILL.md': 'f709ea17d7c76c2746cb474a856cc495d95d4b107643599ae68a2c0a6962ca13'}
